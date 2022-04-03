@@ -15,12 +15,12 @@ If you die while holding it, an explosive lightning strike will hit you and you 
 ![The recipe](https://github.com/GuilledlC/Minecraft-Necronomicon/blob/master/wiki/images/NecronomiconRecipe.png)
 
 The recipe consists of:
-* 3 Rotten Flesh
+* 4 Rotten Flesh
 * 1 Spider Eye
 * 1 Book and Quill
+* 1 Gold Ingot
 * 1 Bone
 * 1 Iron Ingot
-* 1 Gold Ingot
 
 ## Other uses
 

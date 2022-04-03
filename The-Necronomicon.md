@@ -11,6 +11,7 @@ If you die while holding it, an explosive lightning strike will hit you and you 
 ## How to craft it
 
 ![The recipe](https://github.com/GuilledlC/Minecraft-Necronomicon/blob/master/wiki/images/NecronomiconRecipe.png)
+
 The recipe consists of:
 * 3 Rotten Flesh
 * 1 Spider Eye
